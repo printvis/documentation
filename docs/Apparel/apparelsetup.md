@@ -1,6 +1,6 @@
 # Apparel Installation and Setup
 
-PrintVis must be installed prior to installing the Apparel app.
+TEST PULL REQUEST PrintVis must be installed prior to installing the Apparel app.
 
 ## Installation
 1. Go to the Extension Marketplace and search PrintVis. Select “Get it now” below the PrintVis Apparel app and agree to the terms.
