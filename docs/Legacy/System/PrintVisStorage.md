@@ -108,3 +108,32 @@ Open “PrintVis Storage log”
 -   Click on Case ID to open the case
 
 -   Use the case card action “Restore from Storage”
+
+## Required Microsoft Graph API permissions
+
+If you use your own Microsoft Entra App Registration for PrintVis Cloud Storage, add these Microsoft Graph permissions to your app registration.
+
+**Permission type:** Delegated
+
+PrintVis Cloud Storage accesses SharePoint and OneDrive for a signed-in user. You must configure **Delegated permissions**, not **Application permissions.**
+
+### Required delegated permissions
+
+| Permission | Purpose |
+| --- | --- |
+| `offline_access` | Keeps the connection active. The user does not need to sign in again. |
+| `User.Read`| Signs in the user and reads the basic user profile. |
+| `Files.ReadWrite.All`| Reads and writes files that the user can access. |
+| `Sites.ReadWrite.All`| Reads and writes items in SharePoint sites that the user can access.|
+
+### Procedure
+1.	Open your app registration in the Microsoft Entra admin center.
+2.	Open **API permissions.**
+3.	Select **Add a permission.**
+4.	Select **Microsoft Graph.**
+5.	Select **Delegated permissions.**
+6.	Add the four permissions from the table above.
+7.	If your tenant requires admin consent, select **Grant admin consent for your organization.**
+
+### Note
+PrintVis Cloud Storage does not support `Sites.Selected`. You cannot use `Sites.Selected` to limit access to specific SharePoint sites. Access depends on the SharePoint sites and files that the signed-in user can access.
