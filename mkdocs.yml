@@ -60,10 +60,13 @@ nav:
       - Overview: Copilot/index.md
       - Case Creation via AI Search: Copilot/ai-search-tool.md
       - Capacity Optimization: Copilot/capacity-optimization.md
-  - Apparel:
-      - Apparel overview: Apparel/index.md
-      - Apparel setup: Apparel/apparelsetup.md
-      - Apparel usage: Apparel/apparelusage.md
+  - Industry Solutions:
+      - Apparel:
+          - Apparel overview: Apparel/index.md
+          - Apparel setup: Apparel/apparelsetup.md
+          - Apparel usage: Apparel/apparelusage.md
+      - Label:
+          - Overview: Industry-Solutions/Label/index.md
   - Integrations: ../Integrations/
   - Support portal documentation:
       - General:
@@ -318,6 +321,12 @@ nav:
       - PrintVis Onboarding Guide: Legacy/General/PrintVisOnboardingGuide.md
       - PrintVis Assisted Setup: Legacy/General/PrintVisAssistedSetup.md
       - PrintVis Assisted Setup - Additional To Dos: Legacy/General/ToDo-AS.md
+  - Reporting & Analytics:
+      - Overview: Reporting-Analytics/index.md
+      - Reports & Analysis:
+          - Overview: Reporting-Analytics/Reports-Analysis/index.md
+      - Operational KPIs:
+          - Overview: Reporting-Analytics/Operational-KPIs/index.md
 
 theme:
   name: material
